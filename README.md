@@ -191,7 +191,7 @@ The IPL Analytics & Performance Intelligence project demonstrates how Power BI c
 
 By combining match-level data, ball-by-ball statistics, player information, and team details, the project provides an interactive platform for exploring IPL performance from multiple perspectives.
 
----
+--------------
 
 **Project Domain:** Data Analytics
 
