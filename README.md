@@ -179,7 +179,6 @@ The dashboard provides insights into:
 ## 👥 Team Members
 
 | S.No | Name |
-|---|---|---|
 
 | 1 | [Kancharla Shiva Shankar] | 
 
