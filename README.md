@@ -134,7 +134,7 @@ The Power BI report contains five pages:
 ### 6. Team Details(Drill Through Page)
 - Team wise in detail analysis.
 - It is a drill through page connected to IPL Overview page.
-- ![Team Details(Drill Through](/Screenshots/Team_Details(Drill_through).png)
+- ![Team Details(Drill Through](/Screenshots/Team_Details(Drill_Through).png)
 
 ## 📸 Dashboard Screenshots
 
