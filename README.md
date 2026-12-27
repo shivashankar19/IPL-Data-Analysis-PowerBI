@@ -106,6 +106,8 @@ The Power BI report contains five pages:
 - Total Sixes
 - Average Runs per Match
 - Team and season-level performance trends.
+- ![Batting Overview](/Screenshots/Batting_Overview.png)
+- ![Bowling Overview](/Screenshots/Bowling_Overview.png)
 
 ### 3. Match Analysis
 - Match outcomes.
@@ -113,18 +115,26 @@ The Power BI report contains five pages:
 - Toss decision analysis.
 - City and venue analysis.
 - Tied and no-result matches.
+- ![Match Analysis Page](/Screenshots/Match_Analysis.png)
 
 ### 4. Player Analysis
 - Top run scorers.
 - Leading wicket takers.
 - Player performance comparisons.
 - Batting and bowling statistics.
+- ![Player Performance Page](/Screenshots/Player_Performance.png)
 
 ### 5. Team Performance
 - Team-wise total runs.
 - Team-wise wickets.
 - Matches won by teams.
 - Comparative team performance.
+- ![team Performance Analysis Page](/Screenshots/Team_Performance_Analysis.png)
+
+### 6. Team Details(Drill Through Page)
+- Team wise in detail analysis.
+- It is a drill through page connected to IPL Overview page.
+- ![Team Details(Drill Through](/Screenshots/Team_Details(Drill_through).png)
 
 ## 📸 Dashboard Screenshots
 
