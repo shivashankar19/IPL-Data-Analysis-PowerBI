@@ -96,7 +96,8 @@ The Power BI report contains five pages:
 ### 1. Home Page
 - Project introduction and navigation.
 - Provides access to the analytical dashboard pages.
-![Home Page](/Home_Page.png)
+- ![Home Page](/Screenshots/Home_Page.png)
+
 
 ### 2. IPL Overview
 - Total Matches
