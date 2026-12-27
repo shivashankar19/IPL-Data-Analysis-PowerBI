@@ -190,13 +190,13 @@ The dashboard provides insights into:
 
 ## 👥 Team Members
 
-| S.No | Name |
+| S.No | Name | Github
 
-| 1 | [Kancharla Shiva Shankar] | 
+| 1 | [Kancharla Shiva Shankar] | [https://github.com/shivashankar19]
 
-| 2 | [Bayyapu Sameer Reddy] | 
+| 2 | [Bayyapu Sameer Reddy] | [https://github.com/sameerreddy2161-cyber]
 
-| 3 | [Deekonda Sukumar] |
+| 3 | [Deekonda Sukumar] | [https://github.com/sukumardeekonda]
 
 
 ## 🏁 Conclusion
